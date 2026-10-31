@@ -1,0 +1,24 @@
+Typing Coach - sound and word-list sources and licences.
+
+SOUNDS
+Most built-in sounds in the sounds/ folder were synthesized for earlier
+versions of this add-on. The original generator script is not part of this
+source package. No third-party recording is claimed for these generated assets. (Celebration effects such as applause.wav are generated claps, not
+recordings - no applause recording with a verifiable CC0 licence was found
+at its source page, so everything was generated instead.)
+Exception: end.wav was recorded by the author himself (Sumit Mahto) and
+supplied on 15 October 2026.
+You can replace any sound with your own short WAV via Settings > Sounds.
+
+WORD LISTS
+English spelling lists (data/spelling/en/) are hand-written for this add-on.
+English hints (hints_en.txt) and Hindi glosses (hints_hi.txt) are
+hand-written; Hindi glosses are marked for native review.
+Hindi spelling lists (data/spelling/hi/) are hand-written for this add-on and
+marked for native review.
+Earlier builds used SCOWL-derived material for spell-check ideas only;
+no SCOWL word file ships in this add-on.
+
+PRAISE LINES
+data/praise_en.txt and data/praise_hi.txt are written for this add-on.
+Hindi lines are marked for native review.

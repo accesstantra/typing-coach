@@ -1,0 +1,332 @@
+# English word hints for Spelling Practice. One word per line:
+# word | short definition | example sentence
+# Edit freely; the add-on reads these as plain text.
+age | how old someone is | What is your age?
+air | what we breathe | Open the window and let in some air.
+and | joins words together | I like tea and coffee.
+ant | a tiny insect that lives in colonies | An ant carried a crumb away.
+arm | the limb from shoulder to hand | Raise your right arm.
+art | drawing, painting and similar work | She is good at art.
+ash | grey powder left after burning | The fire left only ash.
+ask | to put a question | Ask the teacher for help.
+ate | past of eat | He ate his lunch quickly.
+bad | not good | That was a bad idea.
+bag | something you carry things in | Put the books in your bag.
+ban | to not allow | The school will ban chewing gum.
+bat | a flying animal, or a cricket stick | The batsman lifted his bat.
+bed | furniture for sleeping | Go to bed on time.
+bee | an insect that makes honey | A bee sat on the flower.
+beg | to ask for something humbly | Do not beg for marks.
+big | large in size | An elephant is a big animal.
+bit | a small piece | He ate every bit of the roti.
+box | a container with sides | The toys are in the box.
+boy | a male child | The boy is playing cricket.
+bus | a large road vehicle for many people | We go to school by bus.
+but | shows a contrast | He is small but strong.
+buy | to get something by paying money | I will buy a new pen.
+can | to be able to | She can swim well.
+cap | a soft hat | He wears a cap in the sun.
+car | a four-wheeled motor vehicle | The car stopped at the gate.
+cat | a small furry pet animal | The cat drank the milk.
+cow | a farm animal that gives milk | The cow is grazing in the field.
+cry | to weep | The baby began to cry.
+cup | a small drinking vessel | She poured tea into a cup.
+cut | to divide with a knife or scissors | Cut the paper in two.
+dad | father | My dad drives a bus.
+day | twenty-four hours | There are seven days in a week.
+den | a wild animal's home | The lion returned to its den.
+dew | tiny drops of water on grass in the morning | Dew shone on the leaves.
+did | past of do | He did his homework.
+dig | to make a hole in the ground | The dog will dig a hole.
+dim | not bright | The room was dim.
+dip | to put into liquid briefly | Dip the biscuit in tea.
+dog | a common pet animal that barks | The dog guards the house.
+dot | a small round mark | Put a dot at the end.
+dry | not wet | Hang the clothes to dry.
+ear | the body part for hearing | The teacher whispered in my ear.
+eat | to take food | Eat your vegetables.
+egg | hens lay these | Boil an egg for breakfast.
+end | the finish | The film has a happy end.
+eye | the body part for seeing | Close one eye.
+fan | a machine that moves air | Switch on the fan.
+far | at a great distance | The school is not far.
+fat | with a lot of flesh | The cat is fat and lazy.
+fed | gave food to | She fed the birds.
+few | not many | A few students were absent.
+fig | a small sweet fruit | Figs are good for health.
+fin | a fish uses it to swim | The shark's fin cut the water.
+fit | healthy and strong | Exercise keeps you fit.
+fix | to repair | The mechanic will fix the cycle.
+fly | to move through the air | Birds fly south in winter.
+fog | thick mist | Fog covered the road.
+for | shows purpose | This gift is for you.
+fox | a clever wild animal | The fox ran into the forest.
+fry | to cook in hot oil | Mother will fry the pakoras.
+fun | enjoyment | The picnic was great fun.
+fur | soft thick hair of animals | The rabbit has soft fur.
+gap | a space between things | There is a gap in the fence.
+gas | cooking fuel, or air-like substance | Light the gas stove.
+get | to obtain | Get me a glass of water.
+got | past of get | He got a prize.
+gum | used for sticking, or the flesh around teeth | Stick it with gum.
+gut | the stomach area | Trust your gut feeling.
+guy | a man or boy | He is a nice guy.
+gym | a place for exercise | They exercise at the gym.
+had | past of have | I had a fever.
+ham | a kind of meat | The shop sells ham.
+has | third person of have | She has two brothers.
+hat | head covering | He took off his hat.
+hay | dried grass for animals | The cows ate the hay.
+hen | a female chicken | The hen laid an egg.
+her | belonging to a female | This is her book.
+hey | a call for attention | Hey, wait for me!
+hid | past of hide | The child hid behind the door.
+him | object form of he | Give him the letter.
+hip | the joint below the waist | She put her hand on her hip.
+hit | to strike | Do not hit your brother.
+hop | to jump on one foot | The children hop in the game.
+hot | very warm | The tea is too hot.
+how | in what way | How did you do that?
+hug | to hold tightly with love | She gave her mother a hug.
+hut | a small simple house | The farmer lives in a hut.
+ice | frozen water | Put ice in the glass.
+ill | sick | He stayed home because he was ill.
+ink | the liquid in pens | The pen has blue ink.
+inn | a small hotel | They stayed at an inn.
+its | belonging to it | The dog wagged its tail.
+jam | sweet fruit spread, or a traffic block | Spread jam on the bread.
+jar | a glass container | The jar is full of pickles.
+jet | a fast aeroplane | The jet flew overhead.
+job | work that pays money | He got a job in the bank.
+jog | to run slowly | They jog in the park every morning.
+joy | great happiness | Her eyes shone with joy.
+jug | a vessel for pouring liquids | Fill the jug with water.
+jump | to spring off the ground | The cat can jump high.
+keep | to hold on to | Keep the change.
+kick | to strike with the foot | Kick the ball hard.
+kind | gentle and helpful | Be kind to animals.
+king | a male ruler | The king lived in a palace.
+kiss | to touch with the lips as a greeting | Mother gave him a kiss.
+kite | a bird, or a paper toy flown on a string | The kite rose high in the sky.
+knee | the middle leg joint | He fell and hurt his knee.
+knit | to make cloth from wool with needles | Grandma will knit a sweater.
+lake | a large body of still water | Boats float on the lake.
+lamb | a young sheep | The lamb followed its mother.
+lamp | gives light | Light the lamp in the evening.
+land | the solid part of the earth | The ship reached land.
+last | coming after all others | He came last in the race.
+late | after the right time | Do not be late for school.
+leaf | the green part of a plant | A leaf fell from the tree.
+left | opposite of right | Turn left at the corner.
+lend | to give for a short time | Lend me your pen.
+less | a smaller amount | Drink less tea.
+life | the state of being alive | Water is necessary for life.
+like | to enjoy, or similar to | I like mangoes.
+lion | the king of beasts | The lion roared loudly.
+list | items written one below another | Make a list of the guests.
+live | to be alive, or to stay somewhere | They live in Delhi.
+long | great in length | The train is very long.
+look | to see | Look at the board.
+lord | a master or god | The lord of the manor.
+lost | not able to find the way | The child was lost in the fair.
+loud | making a lot of sound | The radio is too loud.
+love | deep affection | A mother's love is pure.
+luck | good or bad fortune | Wish me luck for the exam.
+made | past of make | She made a doll.
+mail | letters and parcels | The mail came late today.
+main | most important | The main gate is closed.
+make | to create | Make a card for her birthday.
+many | a large number | Many people came to the fair.
+mark | a sign or score | He got full marks in Hindi.
+meal | food eaten at one time | We had a good meal.
+meat | animal flesh as food | Some people do not eat meat.
+milk | white liquid from cows | Drink a glass of milk daily.
+mind | the part that thinks | Keep your mind calm.
+mine | belonging to me | This pen is mine.
+moon | shines in the night sky | The moon is full tonight.
+more | a greater amount | Give me more rice.
+most | the greatest amount | Most students passed.
+much | a large amount | There is not much milk left.
+must | have to | You must obey your parents.
+nail | the hard tip of a finger, or an iron spike | Cut your nails weekly.
+name | what a person is called | Write your name here.
+near | close by | The shop is near the school.
+need | to require | Plants need water.
+nest | a bird's home | The sparrow built a nest.
+news | fresh information | Listen to the news daily.
+next | coming after | Who is next in the line?
+nice | pleasant | What a nice dress!
+nine | one more than eight | Nine players make a baseball team.
+nose | the body part for smelling | He has a cold nose.
+note | a short written message | Leave a note on the table.
+now | at this moment | Do it now.
+oak | a strong tree | The oak gives good shade.
+odd | not even, or strange | Three is an odd number.
+off | not on | Switch off the light.
+oil | greasy liquid used in cooking | Heat the oil in the pan.
+old | not new, or aged | My grandfather is old.
+one | the first number | One plus one is two.
+our | belonging to us | This is our house.
+out | not inside | The cat went out.
+owl | a night bird | The owl hunts at night.
+own | belonging to oneself | He built his own house.
+pad | a soft cushion or a writing block | Write it on the pad.
+pal | a friend | He is my best pal.
+pan | a cooking vessel | Heat the pan on the stove.
+park | a public garden, or to stop a vehicle | Children play in the park.
+part | a piece of a whole | Read the first part of the story.
+pass | to succeed, or to hand over | Study hard and pass the exam.
+path | a narrow way | Follow the forest path.
+pear | a juicy fruit | The pear is sweet.
+pick | to choose, or to pluck | Pick a ripe mango.
+pile | things stacked up | A pile of books lay on the desk.
+pink | a light red colour | She wore a pink frock.
+play | to have fun, or a drama | The children play in the evening.
+plum | a small purple fruit | Plums are in season.
+pond | a small body of still water | Ducks swim in the pond.
+pool | a small deep body of water, or a swimming tank | They swim in the pool.
+poor | having little money | Help the poor.
+post | mail, or to send | Post the letter today.
+pray | to speak to God | We pray every morning.
+pull | to draw towards oneself | Pull the door open.
+push | to press away from oneself | Push the cart up the slope.
+rain | water falling from clouds | The rain cooled the air.
+read | to look at and understand writing | Read the lesson twice.
+rest | to relax | Take some rest after lunch.
+rice | a food grain | We eat rice at lunch.
+rich | having a lot of money | He is a rich merchant.
+ride | to sit on and travel | Ride your cycle carefully.
+ring | a circle of metal, or a bell's sound | She wears a gold ring.
+road | a way for vehicles | Cross the road carefully.
+rock | a large stone | The ship hit a rock.
+roll | to move by turning over | Roll the roti thin.
+roof | the top cover of a house | The roof leaks in the rain.
+room | a part of a house | Clean your room daily.
+root | the part of a plant under the ground | Roots drink water from the soil.
+rose | a fragrant flower | The rose is red.
+rule | a law or instruction | Follow the rules of the game.
+rush | to hurry | Do not rush your work.
+said | past of say | He said he was tired.
+sail | to travel on water with wind | The boats sail down the river.
+salt | white seasoning | Add a little salt.
+same | not different | We go to the same school.
+sand | tiny grains of rock | Children play with sand.
+save | to keep safe, or to not spend | Save water.
+seed | plants grow from it | Sow the seeds in rows.
+seem | to appear | You seem tired.
+sell | to give for money | They sell fresh fruit.
+send | to cause to go | Send me a message.
+ship | a large boat | The ship crossed the sea.
+shop | a place to buy things | The shop opens at nine.
+sick | ill | She is sick today.
+side | a surface or edge | Stand on the left side.
+silk | a soft shiny cloth | She wore a silk saree.
+sing | to make music with the voice | Birds sing in the morning.
+sink | to go under water, or a wash basin | Stones sink in water.
+site | a place | This is the site of the new school.
+size | how big something is | What is your shoe size?
+skin | the outer covering of the body | Wash your skin with soap.
+slip | to slide and nearly fall | Do not slip on the wet floor.
+slow | not fast | The tortoise is slow.
+snow | frozen rain falling as flakes | Snow covers the mountains.
+soap | used for washing | Wash your hands with soap.
+sock | worn on the foot inside the shoe | Wear clean socks.
+soft | not hard | The pillow is soft.
+soil | the earth in which plants grow | This soil is fertile.
+sold | past of sell | He sold his old cycle.
+some | a few | Give me some water.
+song | a musical piece with words | She sang a sweet song.
+soon | in a short time | The train will come soon.
+sort | a kind, or to arrange | Sort the books by size.
+soul | the spirit of a person | Music calms the soul.
+soup | liquid food | Have some hot soup.
+sour | tasting like a lemon | The curd is sour.
+star | shines in the night sky | The stars are bright tonight.
+stay | to remain | Stay at home today.
+stem | the part of a plant holding it up | Cut the stem of the rose.
+step | one movement of the foot, or a stair | Take one step forward.
+stop | to not move or continue | The bus will stop here.
+such | of that kind | I have never seen such a sight.
+sure | certain | Are you sure of the answer?
+swan | a graceful white water bird | The swan glided on the lake.
+swim | to move through water | Learn to swim this summer.
+tail | the rear part of an animal | The dog wagged its tail.
+take | to get hold of | Take an umbrella with you.
+talk | to speak | Do not talk in the library.
+tall | of great height | He is a tall boy.
+tank | a large container for liquid | The tank is full of water.
+tape | a sticky strip, or a recording strip | Stick it with tape.
+task | a piece of work | Finish the task on time.
+team | a group playing together | Our team won the match.
+tear | a drop from the eye, or to rip | A tear rolled down her cheek.
+tell | to say something to someone | Tell me the truth.
+tent | a cloth shelter | We slept in a tent.
+than | used in comparisons | He is taller than me.
+that | points to something | That is my bag.
+them | object form of they | Give the books to them.
+then | at that time, or after that | We ate, and then we slept.
+they | more than one person | They are my friends.
+thin | not thick | The paper is thin.
+this | points to something near | This is my pen.
+tick | a small mark, or a clock's sound | Put a tick on the right answer.
+tide | the rise and fall of the sea | The tide is high today.
+tied | past of tie | He tied the dog to the post.
+time | hours, minutes, seconds | What is the time now?
+tiny | very small | An ant is a tiny insect.
+told | past of tell | She told me a story.
+tone | the quality of a sound | Speak in a polite tone.
+took | past of take | He took the bus to school.
+tool | an instrument for work | A hammer is a useful tool.
+top | the highest part | The flag is on top of the building.
+town | bigger than a village | Our town has two schools.
+tree | a tall plant with a trunk | The banyan is a huge tree.
+trip | a journey | We went on a trip to Agra.
+true | not false | Is the news true?
+tune | a melody | Play a happy tune.
+turn | to rotate, or one's chance | It is your turn now.
+twin | one of two children born together | The twins look alike.
+type | to write on a keyboard | Type your name here.
+unit | a single part or measure | The metre is a unit of length.
+upon | on | The book is upon the table.
+used | past of use | He used my pen.
+very | to a high degree | The tea is very hot.
+wait | to stay until something happens | Wait for your turn.
+wake | to stop sleeping | Wake up early.
+walk | to go on foot | We walk to school.
+wall | the side of a room or building | Hang the picture on the wall.
+want | to wish for | Do you want some tea?
+warm | pleasantly hot | Wear warm clothes in winter.
+wash | to clean with water | Wash your hands before eating.
+wave | moving water, or a hand signal | The waves were high.
+weak | not strong | He is weak after the illness.
+wear | to have clothes on | Wear your uniform to school.
+week | seven days | There are four weeks in a month.
+well | in a good way, or a water source | She sings well.
+went | past of go | He went to the market.
+were | past of are | We were happy.
+west | where the sun sets | The sun sets in the west.
+what | asks about things | What is your name?
+when | asks about time | When will you come?
+wide | broad | The river is wide.
+wife | a married woman | His wife is a doctor.
+wild | not tame | Wild animals live in the forest.
+will | shows the future | I will help you.
+wind | moving air | The wind blew away the papers.
+wine | a drink made from grapes | The shop sells wine.
+wing | a bird flies with it | The bird broke its wing.
+wire | a thin metal thread | Do not touch the electric wire.
+wise | having good judgement | The old man is wise.
+wish | to want something | I wish you success.
+with | together with | Come with me.
+wolf | a wild animal like a dog | The wolf howled at night.
+wood | the hard part of a tree | The table is made of wood.
+word | a unit of language | Spell the word correctly.
+work | effort or a job | Hard work brings success.
+worm | a small crawling creature | Birds eat worms.
+yard | an open area by a house, or a measure | The children play in the yard.
+year | twelve months | A year has twelve months.
+yell | to shout | Do not yell in class.
+your | belonging to you | This is your book.
+zero | the number for nothing | Zero means nothing.
+zone | an area | This is a no-parking zone.
+zoom | to move very fast | The bike zoomed past us.

@@ -1,0 +1,331 @@
+# Hindi meanings for English spelling words. word | Hindi meaning
+# NOTE FOR REVIEW: for Sumit's native check - edit anything unnatural.
+age | उम्र
+air | हवा
+and | और
+ant | चींटी
+arm | बांह
+art | कला
+ash | राख
+ask | पूछना
+ate | खाया
+bad | बुरा
+bag | थैला
+ban | रोक, पाबंदी
+bat | चमगादड़, बल्ला
+bed | बिस्तर
+bee | मधुमक्खी
+beg | भीख माँगना
+big | बड़ा
+bit | छोटा टुकड़ा
+box | डिब्बा
+boy | लड़का
+bus | बस
+but | लेकिन
+buy | खरीदना
+can | सकना
+cap | टोपी
+car | गाड़ी
+cat | बिल्ली
+cow | गाय
+cry | रोना
+cup | कप
+cut | काटना
+dad | पिता, पापा
+day | दिन
+den | मांद
+dew | ओस
+did | किया
+dig | खोदना
+dim | मंद
+dip | डुबोना
+dog | कुत्ता
+dot | बिंदु
+dry | सूखा
+ear | कान
+eat | खाना
+egg | अंडा
+end | अंत
+eye | आँख
+fan | पंखा
+far | दूर
+fat | मोटा
+fed | खिलाया
+few | कुछ
+fig | अंजीर
+fin | मछली का पंख
+fit | तंदुरुस्त
+fix | ठीक करना
+fly | उड़ना
+fog | कोहरा
+for | के लिए
+fox | लोमड़ी
+fry | तलना
+fun | मज़ा
+fur | रोएँ
+gap | खाली जगह
+gas | गैस
+get | पाना
+got | पाया
+gum | गोंद
+guy | आदमी
+gym | व्यायामशाला
+had | था
+hat | टोपी
+hay | सूखी घास
+hen | मुर्गी
+her | उसका
+hey | सुनो
+hid | छिपा
+him | उसे
+hip | कूल्हा
+hit | मारना
+hop | कूदना
+hot | गरम
+how | कैसे
+hug | गले लगाना
+hut | झोपड़ी
+ice | बर्फ
+ill | बीमार
+ink | स्याही
+inn | सराय
+its | इसका
+jam | जैम, भीड़
+jar | मर्तबान
+jet | जेट विमान
+job | नौकरी
+jog | धीरे दौड़ना
+joy | खुशी
+jug | जग
+jump | कूदना
+keep | रखना
+kick | लात मारना
+kind | दयालु
+king | राजा
+kiss | चूमना
+kite | पतंग, चील
+knee | घुटना
+knit | बुनना
+lake | झील
+lamb | मेमना
+lamp | दीपक
+land | ज़मीन
+last | आखिरी
+late | देर
+leaf | पत्ता
+left | बायाँ
+lend | उधार देना
+less | कम
+life | जीवन
+like | पसंद
+lion | शेर
+list | सूची
+live | रहना
+long | लंबा
+look | देखना
+lord | प्रभु
+lost | खोया
+loud | ऊँचा आवाज़
+love | प्यार
+luck | किस्मत
+made | बनाया
+mail | डाक
+main | मुख्य
+make | बनाना
+many | बहुत
+mark | निशान, अंक
+meal | भोजन
+meat | मांस
+milk | दूध
+mind | मन
+mine | मेरा
+moon | चाँद
+more | और
+most | सबसे ज़्यादा
+much | बहुत
+must | अवश्य
+nail | नाखून, कील
+name | नाम
+near | पास
+need | ज़रूरत
+nest | घोंसला
+news | समाचार
+next | अगला
+nice | अच्छा
+nine | नौ
+nose | नाक
+note | टिप्पणी
+now | अभी
+oak | बांज का पेड़
+odd | विषम, अजीब
+off | बंद
+oil | तेल
+old | पुराना
+one | एक
+our | हमारा
+out | बाहर
+owl | उल्लू
+own | अपना
+pad | गद्दी, पैड
+pal | दोस्त
+pan | कड़ाही
+park | पार्क
+part | हिस्सा
+pass | पास होना
+path | रास्ता
+pear | नाशपाती
+pick | चुनना, तोड़ना
+pile | ढेर
+pink | गुलाबी
+play | खेलना
+plum | आलूबुखारा
+pond | तालाब
+pool | पानी का हौज
+poor | ग़रीब
+post | डाक, खंभा
+pray | प्रार्थना करना
+pull | खींचना
+push | धक्का देना
+rain | बारिश
+read | पढ़ना
+rest | आराम
+rice | चावल
+rich | अमीर
+ride | सवारी करना
+ring | अंगूठी, घंटी
+road | सड़क
+rock | चट्टान
+roll | लुढ़कना, रोल
+roof | छत
+room | कमरा
+root | जड़
+rose | गुलाब
+rule | नियम
+rush | जल्दी करना
+said | कहा
+sail | पाल से चलना
+salt | नमक
+same | वही
+sand | रेत
+save | बचाना
+seed | बीज
+seem | लगना
+sell | बेचना
+send | भेजना
+ship | जहाज
+shop | दुकान
+sick | बीमार
+side | तरफ
+silk | रेशम
+sing | गाना
+sink | डूबना, सिंक
+site | जगह
+size | नाप
+skin | त्वचा
+slip | फिसलना
+slow | धीमा
+snow | बर्फ
+soap | साबुन
+sock | मोज़ा
+soft | नरम
+soil | मिट्टी
+sold | बेचा
+some | कुछ
+song | गीत
+soon | जल्द
+sort | किस्म, छाँटना
+soul | आत्मा
+soup | सूप
+sour | खट्टा
+star | तारा
+stay | रुकना
+stem | तना
+step | कदम
+stop | रुकना
+such | ऐसा
+sure | पक्का
+swan | राजहंस
+swim | तैरना
+tail | पूँछ
+take | लेना
+talk | बात करना
+tall | लंबा
+tank | टंकी
+tape | फीता
+task | काम
+team | टीम
+tear | आँसू, फाड़ना
+tell | बताना
+tent | तंबू
+than | से
+that | वह
+them | उन्हें
+then | फिर
+they | वे
+thin | पतला
+this | यह
+tick | सही का निशान
+tide | ज्वार
+tied | बांधा
+time | समय
+tiny | बहुत छोटा
+told | बताया
+tone | सुर
+took | लिया
+tool | औज़ार
+top | ऊपर
+town | कस्बा
+tree | पेड़
+trip | यात्रा
+true | सच
+tune | धुन
+turn | मोड़, बारी
+twin | जुड़वाँ
+type | टाइप करना
+unit | इकाई
+upon | पर
+used | इस्तेमाल किया
+very | बहुत
+wait | इंतज़ार करना
+wake | जागना
+walk | चलना
+wall | दीवार
+want | चाहना
+warm | गुनगुना
+wash | धोना
+wave | लहर
+weak | कमज़ोर
+wear | पहनना
+week | हफ्ता
+well | अच्छा, कुआँ
+went | गया
+were | थे
+west | पश्चिम
+what | क्या
+when | कब
+wide | चौड़ा
+wife | पत्नी
+wild | जंगली
+will | करेगा
+wind | हवा
+wine | शराब
+wing | पंख
+wire | तार
+wise | बुद्धिमान
+wish | इच्छा
+with | साथ
+wolf | भेड़िया
+wood | लकड़ी
+word | शब्द
+work | काम
+worm | कीड़ा
+yard | आँगन, गज
+year | साल
+yell | चिल्लाना
+your | तुम्हारा
+zero | शून्य
+zone | क्षेत्र
+zoom | तेज़ी से जाना
+gut | आंत, हिम्मत
+ham | सूअर का मांस
+has | रखता है

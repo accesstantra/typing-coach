@@ -1,0 +1,24 @@
+Typing Coach design sources, consulted 20 October 2026
+
+NVDA transient speech commands and synth support. These source files support a bounded opt-in pitch command, not a listening test or support promise for all voices:
+https://raw.githubusercontent.com/nvaccess/nvda/release-2026.1/source/speech/commands.py
+https://raw.githubusercontent.com/nvaccess/nvda/release-2026.1/source/synthDrivers/sapi5.py
+https://raw.githubusercontent.com/nvaccess/nvda/master/source/synthDrivers/espeak.py
+https://raw.githubusercontent.com/nvaccess/nvda/master/source/synthDrivers/oneCore.py
+https://raw.githubusercontent.com/nvaccess/nvda/master/source/speech/manager.py
+
+Hindi anchor cross-checks. Ordinary examples are used; pedagogical text is not copied. Rare forms are explicitly within-word examples; native review remains needed:
+https://www.cfilt.iitb.ac.in/hindishabdamitra/class/
+https://kids.codingmarble.com/ka-kha-ga/
+https://teachingyatra.com/hindi-varnamala/
+
+Game patterns informed the five distinct challenges, not copied code, wording or recordings. Product descriptions are not independent accessibility certification:
+https://webfriendlyhelp.com/keyquest/
+https://www.type.fast/word-rain
+https://www.yesaccessible.com/images/documents/complete_typeability_help.pdf
+https://www.perkins.org/resource/typeability-more-just-accessible-touch-typing-tutor/
+https://blind.support/software-for-learning-the-keyboard/
+
+Timing adjustment, audio controls and avoiding conflicting prompts; web guidance used as a design reference, not a native WCAG compliance claim:
+https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html
+https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html

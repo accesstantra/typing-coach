@@ -1,0 +1,15 @@
+Typing Coach v21 verification (version 26.1; public-release packaging of the v20 build)
+
+What was checked:
+- 60 automated checks pass: logic, sequencing and interface tests running the add-on code under plain Python with simulated NVDA interfaces and a real wx dialog rig on Linux.
+- The add-on code, lessons, word banks and sounds in this package are identical to the v20 build the author ran on his own machine; v21 changes only the compatibility declaration and the in-package documents.
+- The author used v20 on Windows with NVDA 2026.2 and reported everything working (his ordinary use on 27 October 2026, not a structured test pass). On that basis the manifest's last-tested declaration is 2026.2.
+
+What the automated checks cannot prove: real screen-reader audio, timing and focus behaviour on Windows. The author's real-device use covers the build as he uses it; it is not lab testing.
+
+Still pending or not verified:
+- Hindi native-speaker review of Hindi lesson text, hints and praise lines (long pending).
+- Synth-specific speech timing across voices and rates; IME/TSF composition behaviour on Hindi input.
+- The NVDA Add-on Store's official automated validation runs only at submission; this package has not yet been submitted, reviewed or accepted.
+
+Practice, Timed dictation and Exam typing, scoring, word banks, certificates and saved progress are unchanged.

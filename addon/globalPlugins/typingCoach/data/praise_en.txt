@@ -1,0 +1,98 @@
+# Typing Coach - English praise and correction lines.
+# One line per entry. {name} is replaced with the learner's name.
+# Edit freely; keep one line per entry. Lines are picked without repeating
+# until every line in a section has been used once.
+
+[praise]
+Well done {name}
+Nice typing {name}
+That was clean work {name}
+Your fingers are learning fast {name}
+Lovely {name} Keep going
+Smooth and steady {name}
+That is exactly how it is done {name}
+Good hands {name}
+You are getting quicker {name}
+Beautiful typing {name}
+Sharp and correct {name}
+The keyboard is starting to listen to you {name}
+Strong work {name}
+You made that look easy {name}
+Every key in the right place {name}
+That felt good right {name}
+Your practice is showing {name}
+Calm and correct {name} That is the way
+
+[streak]
+Unstoppable {name} What a run
+You are on fire {name}
+Look at that streak {name} The keyboard applauds you
+Ten out of ten energy {name}
+You are typing like a pro {name}
+Nobody can stop you today {name}
+That streak is beautiful Do not blink {name}
+Your fingers are dancing {name}
+Record-breaking form {name}
+This is champion typing {name}
+The keys are afraid of you now {name}
+Pure rhythm {name} Pure rhythm
+
+[correct1]
+Almost {name} That one slipped
+Small mistake {name} Take it slow
+No hurry {name} Eyes on the next key
+That key tricked you {name} It happens
+Gentle {name} Press the right one
+One little slip {name} You have got this
+Slow is smooth {name} Try again
+Nearly {name} Feel for the right key
+
+[correct2]
+{name} that key again It is not hiding from you
+Two slips {name} The keyboard is teasing you now
+Hey {name} slow coach Breathe then type
+The wrong key is not your friend {name} Pick the right friend
+{name} your finger went wandering Bring it back
+That letter is playing hide and seek {name} Find it
+Again {name} The key did not move I promise
+Easy now {name} Racing leads to tripping
+
+[correct3]
+{name} concentrate Your hands know this
+Three slips {name} Sit up slow down focus
+Come on {name} You are better than this key
+{name} are your fingers asleep Wake them up
+Stop guessing {name} Think then press
+{name} this lesson is not going to finish itself Focus
+You keep pressing the neighbour {name} Visit the right house
+{name} small pause Find the key in your mind first
+
+[correct4]
+{name} The keyboard and I are having a meeting about you
+Okay {name} the wrong key is now officially tired of being pressed
+{name} even the computer is laughing Show it who is boss
+That key again {name} It has a family Leave it alone
+{name} if that wrong key were a sweet you would be full by now
+Listen {name} the right key is right there It even waved at you
+{name} I am bringing chai Sit down and do this properly
+Enough comedy {name} Slow breath You know this key Press it
+
+[end_pass]
+Lesson complete {name} Very well done
+You passed {name} Your hard work paid off
+Finished {name} Take a moment to be proud
+Another lesson done {name} The next one is waiting
+Passed with style {name}
+That is how you finish a lesson {name}
+Well earned {name} On to the next one
+Complete {name} Your fingers say thank you
+
+[end_fail]
+Not this time {name} Rest a moment and try again
+Close {name} A little more practice and it is yours
+No pass yet {name} Mistakes are how fingers learn
+It did not happen today {name} but you are closer than yesterday
+Take a breath {name} The lesson will wait for you
+Almost there {name} One more try when you are ready
+This key won today {name} Win tomorrow
+Not yet {name} Go slow and it will come
